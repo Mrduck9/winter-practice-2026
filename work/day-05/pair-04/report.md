@@ -50,8 +50,8 @@ function transform(text) {
 
 ## 4. Исходники и README в папке или по ссылке
 
-- Исходники (финальная версия 1.0.1): `day05/my-extension-1.0.1/` — `manifest.json`, `popup.html`, `popup.css`, `popup.js`, `icon.png`, `README.md`.
-- Версия 1.0.0: `day05/my-extension/` (тоже с README).
+- Исходники : `day05/my-extension-1.0.1/` — `manifest.json`, `popup.html`, `popup.css`, `popup.js`, `icon.png`, `README.md`.
+- Версия 1.0.0: `day05/my-extension/`.
 - Ссылки на GitHub-репозиторий/выпуск нет: проект не публиковался, поэтому исходники и README передаются папкой.
 - README описывает установку, пример ввода и ожидаемый результат, разрешения и данные.
 
@@ -158,11 +158,3 @@ date,minutes
 - **Свой значок** — оставлен значок из заготовки `my-extension-start`, отдельно рисовать не стал; лицензии сторонних иконок не задействованы.
 - **Среднее за активный день** (доп. задание «если успел раньше») — не добавлял в `report.js`; на итоги двух проверок CSV это не влияет.
 
-## Вложенные файлы
-
-- `day05/my-extension/` — исходники 1.0.0 + README
-- `day05/my-extension-1.0.1/` — исходники 1.0.1 + README
-- `day05/archives/vremya-chteniya-1.0.0.zip`, `vremya-chteniya-1.0.1.zip`
-- `day05/report/` — страница диаграммы, `report.js`, `focus.csv`, `errors.csv`, `screenshots/`
-- `day05/card.md` — черновик карточки проекта
-- `day05/report.md` — этот отчёт
